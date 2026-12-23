@@ -1,27 +1,50 @@
 [
   {
-    "id": "288092",
-    "company": "기어세컨드",
-    "title": "[TTT] 서브컬쳐 캐주얼 게임 기획자",
-    "info": "경력무관 학력무관 서울 > 성동구 모바일게임 정규직",
-    "deadline": "채용시 4시간 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=288092",
+    "id": "286271",
+    "company": "에이블게임즈",
+    "title": "[크레센트] 시스템 기획자 모집 (경력 3년 이하)",
+    "info": "경력무관 학력무관 서울 > 강남구 모바일게임 정규직",
+    "deadline": "상시 10/22(목) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=286271",
     "source": "게임잡 검색 - 기획",
-    "score": 90,
+    "score": 85,
     "matched_keywords": [
-      "게임 기획",
-      "게임기획",
       "기획자",
+      "시스템 기획",
+      "시스템",
       "서울",
-      "성동"
+      "강남"
     ],
     "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
-    "first_seen": "2026-12-22 06:38",
-    "last_seen": "2026-12-22 06:38",
-    "seen_count": 1,
+    "fetched_at": "2026-12-23 05:53",
+    "first_seen": "2026-10-22 04:37",
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 44,
     "is_active": true,
-    "is_new": true
+    "is_new": false
+  },
+  {
+    "id": "286817",
+    "company": "㈜슈퍼캣",
+    "title": "[슈퍼캣 / 도깨비의세계] 콘텐츠 기획자 모집 (경력)",
+    "info": "경력무관 학력무관 서울 > 강남구 모바일게임 정규직",
+    "deadline": "채용시 11/10(화) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=286817",
+    "source": "게임잡 검색 - 기획",
+    "score": 80,
+    "matched_keywords": [
+      "기획자",
+      "콘텐츠 기획",
+      "서울",
+      "강남"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-23 05:53",
+    "first_seen": "2026-11-10 16:59",
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 2,
+    "is_active": true,
+    "is_new": false
   },
   {
     "id": "285649",
@@ -39,10 +62,10 @@
       "성남"
     ],
     "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
+    "fetched_at": "2026-12-23 05:53",
     "first_seen": "2026-10-12 05:50",
-    "last_seen": "2026-12-22 06:38",
-    "seen_count": 51,
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 52,
     "is_active": true,
     "is_new": false
   },
@@ -62,76 +85,100 @@
       "성남"
     ],
     "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
+    "fetched_at": "2026-12-23 05:53",
     "first_seen": "2026-11-25 08:23",
-    "last_seen": "2026-12-22 06:38",
-    "seen_count": 22,
-    "is_active": true,
-    "is_new": false
-  },
-  {
-    "id": "287984",
-    "company": "㈜이스트게임즈",
-    "title": "[경력] MMORPG 콘텐츠 및 시스템 기획자",
-    "info": "경력1년↑ 학력무관 서울 > 서초구 온라인PC게임, 모바일게임 정규직",
-    "deadline": "채용시 4일 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287984",
-    "source": "게임잡 검색 - 기획",
-    "score": 75,
-    "matched_keywords": [
-      "기획자",
-      "시스템 기획",
-      "시스템",
-      "서울",
-      "서초"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
-    "first_seen": "2026-12-18 05:12",
-    "last_seen": "2026-12-22 06:38",
-    "seen_count": 8,
-    "is_active": true,
-    "is_new": false
-  },
-  {
-    "id": "285828",
-    "company": "기어세컨드",
-    "title": "[레츠고 레전드!] 기획자",
-    "info": "경력무관 학력무관 서울 > 성동구 모바일게임 정규직",
-    "deadline": "채용시 10/12(월) 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=285828",
-    "source": "게임잡 검색 - 기획",
-    "score": 75,
-    "matched_keywords": [
-      "기획자",
-      "서울",
-      "성동"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
-    "first_seen": "2026-10-12 18:59",
-    "last_seen": "2026-12-22 06:38",
+    "last_seen": "2026-12-23 05:53",
     "seen_count": 23,
     "is_active": true,
     "is_new": false
   },
   {
-    "id": "287889",
-    "company": "㈜스튜디오비사이드",
-    "title": "[스타세이비어] UI 디자이너 모집 (계약직)",
-    "info": "경력무관 학력무관 경기 > 성남시 모바일게임 계약직",
-    "deadline": "채용시 7일 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287889",
+    "id": "287674",
+    "company": "㈜슈퍼캣",
+    "title": "[슈퍼캣 / 도깨비의세계] 라이브 기획자 모집 (경력)",
+    "info": "경력2년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
+    "deadline": "채용시 12/07(월) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287674",
     "source": "게임잡 검색 - 기획",
-    "score": 45,
+    "score": 65,
     "matched_keywords": [
-      "경기",
-      "성남"
+      "기획자",
+      "라이브 기획",
+      "서울",
+      "강남"
     ],
     "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
-    "first_seen": "2026-12-15 19:29",
-    "last_seen": "2026-12-22 06:38",
+    "fetched_at": "2026-12-23 05:53",
+    "first_seen": "2026-12-07 07:58",
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 3,
+    "is_active": true,
+    "is_new": false
+  },
+  {
+    "id": "286335",
+    "company": "㈜슈퍼캣",
+    "title": "[슈퍼캣 / 도깨비의세계] 밸런스 기획자 모집 (경력)",
+    "info": "경력5년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
+    "deadline": "채용시 10/23(금) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=286335",
+    "source": "게임잡 검색 - 기획",
+    "score": 65,
+    "matched_keywords": [
+      "기획자",
+      "밸런스",
+      "서울",
+      "강남"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-23 05:53",
+    "first_seen": "2026-10-24 04:30",
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 5,
+    "is_active": true,
+    "is_new": false
+  },
+  {
+    "id": "287242",
+    "company": "에이블게임즈",
+    "title": "[크레센트] 레벨 기획자 모집 (경력 3년 이상)",
+    "info": "경력3년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
+    "deadline": "채용시 11/23(월) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287242",
+    "source": "게임잡 검색 - 기획",
+    "score": 65,
+    "matched_keywords": [
+      "기획자",
+      "레벨 기획",
+      "서울",
+      "강남"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-23 05:53",
+    "first_seen": "2026-11-23 07:27",
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 18,
+    "is_active": true,
+    "is_new": false
+  },
+  {
+    "id": "287675",
+    "company": "㈜슈퍼캣",
+    "title": "[슈퍼캣 / 도깨비의세계] 몬스터 디자인 기획자 모집 (경력)",
+    "info": "경력2년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
+    "deadline": "채용시 12/07(월) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287675",
+    "source": "게임잡 검색 - 기획",
+    "score": 60,
+    "matched_keywords": [
+      "기획자",
+      "서울",
+      "강남"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-23 05:53",
+    "first_seen": "2026-12-07 07:58",
+    "last_seen": "2026-12-23 05:53",
     "seen_count": 3,
     "is_active": true,
     "is_new": false
@@ -141,7 +188,7 @@
     "company": "에이블게임즈",
     "title": "[달토끼키우기&크레센트] 게임 QA 모집",
     "info": "경력무관 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "채용시 21시간 전 등록",
+    "deadline": "채용시 1일 전 등록",
     "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=288074",
     "source": "게임잡 검색 - 기획",
     "score": 45,
@@ -150,10 +197,10 @@
       "강남"
     ],
     "priority_company": false,
-    "fetched_at": "2026-12-22 06:38",
+    "fetched_at": "2026-12-23 05:53",
     "first_seen": "2026-12-21 18:53",
-    "last_seen": "2026-12-22 06:38",
-    "seen_count": 2,
+    "last_seen": "2026-12-23 05:53",
+    "seen_count": 3,
     "is_active": true,
     "is_new": false
   },
@@ -1380,6 +1427,30 @@
     "is_new": false
   },
   {
+    "id": "288092",
+    "company": "기어세컨드",
+    "title": "[TTT] 서브컬쳐 캐주얼 게임 기획자",
+    "info": "경력무관 학력무관 서울 > 성동구 모바일게임 정규직",
+    "deadline": "채용시 4시간 전 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=288092",
+    "source": "게임잡 검색 - 기획",
+    "score": 90,
+    "matched_keywords": [
+      "게임 기획",
+      "게임기획",
+      "기획자",
+      "서울",
+      "성동"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-22 06:38",
+    "first_seen": "2026-12-22 06:38",
+    "last_seen": "2026-12-22 06:38",
+    "seen_count": 1,
+    "is_active": false,
+    "is_new": false
+  },
+  {
     "id": "286064",
     "company": "네오플",
     "title": "[프로젝트DL] 던전(제작) 기획자 (근무지 서울지사)",
@@ -1808,29 +1879,6 @@
     "fetched_at": "2026-11-03 16:59",
     "first_seen": "2026-11-03 16:59",
     "last_seen": "2026-11-03 16:59",
-    "seen_count": 1,
-    "is_active": false,
-    "is_new": false
-  },
-  {
-    "id": "286817",
-    "company": "㈜슈퍼캣",
-    "title": "[슈퍼캣 / 도깨비의세계] 콘텐츠 기획자 모집 (경력)",
-    "info": "경력무관 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "채용시 8시간 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=286817",
-    "source": "게임잡 검색 - 기획",
-    "score": 85,
-    "matched_keywords": [
-      "기획자",
-      "콘텐츠 기획",
-      "서울",
-      "강남"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-11-10 16:59",
-    "first_seen": "2026-11-10 16:59",
-    "last_seen": "2026-11-10 16:59",
     "seen_count": 1,
     "is_active": false,
     "is_new": false
@@ -2511,30 +2559,6 @@
     "first_seen": "2026-10-19 16:36",
     "last_seen": "2026-10-21 14:31",
     "seen_count": 3,
-    "is_active": false,
-    "is_new": false
-  },
-  {
-    "id": "286271",
-    "company": "에이블게임즈",
-    "title": "[크레센트] 시스템 기획자 모집 (경력 3년 이하)",
-    "info": "경력무관 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "상시 10/22(목) 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=286271",
-    "source": "게임잡 검색 - 기획",
-    "score": 85,
-    "matched_keywords": [
-      "기획자",
-      "시스템 기획",
-      "시스템",
-      "서울",
-      "강남"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-12-20 15:12",
-    "first_seen": "2026-10-22 04:37",
-    "last_seen": "2026-12-20 15:12",
-    "seen_count": 43,
     "is_active": false,
     "is_new": false
   },
@@ -3929,6 +3953,30 @@
     "is_new": false
   },
   {
+    "id": "287984",
+    "company": "㈜이스트게임즈",
+    "title": "[경력] MMORPG 콘텐츠 및 시스템 기획자",
+    "info": "경력1년↑ 학력무관 서울 > 서초구 온라인PC게임, 모바일게임 정규직",
+    "deadline": "채용시 4일 전 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287984",
+    "source": "게임잡 검색 - 기획",
+    "score": 75,
+    "matched_keywords": [
+      "기획자",
+      "시스템 기획",
+      "시스템",
+      "서울",
+      "서초"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-22 06:38",
+    "first_seen": "2026-12-18 05:12",
+    "last_seen": "2026-12-22 06:38",
+    "seen_count": 8,
+    "is_active": false,
+    "is_new": false
+  },
+  {
     "id": "283438",
     "company": "㈜컨트롤나인",
     "title": "[미래시] 시스템 기획자",
@@ -4041,6 +4089,28 @@
     "first_seen": "2026-11-30 22:27",
     "last_seen": "2026-12-21 18:53",
     "seen_count": 9,
+    "is_active": false,
+    "is_new": false
+  },
+  {
+    "id": "285828",
+    "company": "기어세컨드",
+    "title": "[레츠고 레전드!] 기획자",
+    "info": "경력무관 학력무관 서울 > 성동구 모바일게임 정규직",
+    "deadline": "채용시 10/12(월) 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=285828",
+    "source": "게임잡 검색 - 기획",
+    "score": 75,
+    "matched_keywords": [
+      "기획자",
+      "서울",
+      "성동"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-22 06:38",
+    "first_seen": "2026-10-12 18:59",
+    "last_seen": "2026-12-22 06:38",
+    "seen_count": 23,
     "is_active": false,
     "is_new": false
   },
@@ -5001,29 +5071,6 @@
     "is_new": false
   },
   {
-    "id": "287674",
-    "company": "㈜슈퍼캣",
-    "title": "[슈퍼캣 / 도깨비의세계] 라이브 기획자 모집 (경력)",
-    "info": "경력2년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "채용시 16시간 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287674",
-    "source": "게임잡 검색 - 기획",
-    "score": 70,
-    "matched_keywords": [
-      "기획자",
-      "라이브 기획",
-      "서울",
-      "강남"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-12-07 22:47",
-    "first_seen": "2026-12-07 07:58",
-    "last_seen": "2026-12-07 22:47",
-    "seen_count": 2,
-    "is_active": false,
-    "is_new": false
-  },
-  {
     "id": "283972",
     "company": "㈜슈퍼캣",
     "title": "[슈퍼캣 / 도깨비의세계] 라이브 기획자 모집 (경력)",
@@ -5043,29 +5090,6 @@
     "first_seen": "2026-08-19 01:50",
     "last_seen": "2026-08-19 01:50",
     "seen_count": 1,
-    "is_active": false,
-    "is_new": false
-  },
-  {
-    "id": "286335",
-    "company": "㈜슈퍼캣",
-    "title": "[슈퍼캣 / 도깨비의세계] 밸런스 기획자 모집 (경력)",
-    "info": "경력5년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "채용시 2일 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=286335",
-    "source": "게임잡 검색 - 기획",
-    "score": 70,
-    "matched_keywords": [
-      "기획자",
-      "밸런스",
-      "서울",
-      "강남"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-10-25 13:41",
-    "first_seen": "2026-10-24 04:30",
-    "last_seen": "2026-10-25 13:41",
-    "seen_count": 4,
     "is_active": false,
     "is_new": false
   },
@@ -8422,28 +8446,6 @@
     "is_new": false
   },
   {
-    "id": "287675",
-    "company": "㈜슈퍼캣",
-    "title": "[슈퍼캣 / 도깨비의세계] 몬스터 디자인 기획자 모집 (경력)",
-    "info": "경력2년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "채용시 16시간 전 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287675",
-    "source": "게임잡 검색 - 기획",
-    "score": 65,
-    "matched_keywords": [
-      "기획자",
-      "서울",
-      "강남"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-12-07 22:47",
-    "first_seen": "2026-12-07 07:58",
-    "last_seen": "2026-12-07 22:47",
-    "seen_count": 2,
-    "is_active": false,
-    "is_new": false
-  },
-  {
     "id": "284105",
     "company": "㈜슈퍼캣",
     "title": "[슈퍼캣 / 도깨비의세계] 전투 디자인 기획자 모집 (경력)",
@@ -9540,29 +9542,6 @@
     "first_seen": "2026-06-29 04:57",
     "last_seen": "2026-06-29 04:57",
     "seen_count": 1,
-    "is_active": false,
-    "is_new": false
-  },
-  {
-    "id": "287242",
-    "company": "에이블게임즈",
-    "title": "[크레센트] 레벨 기획자 모집 (경력 3년 이상)",
-    "info": "경력3년↑ 학력무관 서울 > 강남구 모바일게임 정규직",
-    "deadline": "채용시 11/23(월) 등록",
-    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287242",
-    "source": "게임잡 검색 - 기획",
-    "score": 65,
-    "matched_keywords": [
-      "기획자",
-      "레벨 기획",
-      "서울",
-      "강남"
-    ],
-    "priority_company": false,
-    "fetched_at": "2026-12-20 15:12",
-    "first_seen": "2026-11-23 07:27",
-    "last_seen": "2026-12-20 15:12",
-    "seen_count": 17,
     "is_active": false,
     "is_new": false
   },
@@ -13807,6 +13786,27 @@
     "first_seen": "2026-06-01 19:31",
     "last_seen": "2026-06-02 13:01",
     "seen_count": 2,
+    "is_active": false,
+    "is_new": false
+  },
+  {
+    "id": "287889",
+    "company": "㈜스튜디오비사이드",
+    "title": "[스타세이비어] UI 디자이너 모집 (계약직)",
+    "info": "경력무관 학력무관 경기 > 성남시 모바일게임 계약직",
+    "deadline": "채용시 7일 전 등록",
+    "url": "https://gamejob.co.kr/Recruit/GI_Read/View?GI_No=287889",
+    "source": "게임잡 검색 - 기획",
+    "score": 45,
+    "matched_keywords": [
+      "경기",
+      "성남"
+    ],
+    "priority_company": false,
+    "fetched_at": "2026-12-22 06:38",
+    "first_seen": "2026-12-15 19:29",
+    "last_seen": "2026-12-22 06:38",
+    "seen_count": 3,
     "is_active": false,
     "is_new": false
   },
